@@ -55,7 +55,7 @@ data/csv/      egypt_trade_hs6_series.csv (39,153 rows), totals, chapter and HS6
                policy_actions.csv
 data/json/     dataset metadata and FX reference
 reports/       01-17 analytical reports (see reports/README.md)
-policy_paper/  ministerial brief EN/AR, detailed paper EN/AR, zero-budget reform agenda
+policy_paper/  ministerial brief EN/AR, detailed paper EN/AR, phase findings EN/AR, zero-budget reform agenda
 sources/       source registry (32 referenced source IDs), data quality register
 methodology/   methodology, scoring model, limitations
 schemas/       JSON schemas for the trade series and every register
