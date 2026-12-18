@@ -1,0 +1,6 @@
+year,import_value_usd,export_value_usd,trade_balance_usd,import_hs6_count,export_hs6_count,data_status,source,access_date
+2020,70436788935.09,29322919594.59,-41113869340.5,4502,3070,OFFICIAL_REPORTED,"UN Comtrade public API, reporter 818, partner 0",2026-12-18
+2021,89206204635.31,,,4492,0,OFFICIAL_REPORTED (exports not retrieved for this year),"UN Comtrade public API, reporter 818, partner 0",2026-12-18
+2022,96188945660.23,,,4646,0,OFFICIAL_REPORTED (exports not retrieved for this year),"UN Comtrade public API, reporter 818, partner 0",2026-12-18
+2023,84217629481.74,42553243151.1,-41664386330.64,4613,3338,OFFICIAL_REPORTED,"UN Comtrade public API, reporter 818, partner 0",2026-12-18
+2024,94697971473.44,44846871351.36,-49851100122.08,4707,3326,OFFICIAL_REPORTED,"UN Comtrade public API, reporter 818, partner 0",2026-12-18
