@@ -21,7 +21,7 @@ Reading this correctly: Egypt both imports USD 777 m of semi-finished steel and 
 
 **Steel.** Flat products (720837, 720851): Ezz Steel 2,300,000 t/yr hot strip; the thickness and grade split is not published.
 
-**Textiles.** Polyester filament yarn (540247, 540246, 540233): Misrayon produces POY and textured polyester filament from imported PTA and MEG. This is the most useful finding in the file, because it links three import lines into one chain: PTA (USD 336 m), MEG (USD 166 m) and filament yarn.
+**Textiles.** Polyester filament yarn (540247, 540246, 540233): Misrayon produces POY and textured polyester filament from imported PTA and MEG. This is the most useful finding in the file, because it links three import lines into one chain: PTA (USD 111.44 m in 2024), MEG (USD 166.31 m in 2024) and filament yarn.
 
 **Pharmaceuticals.** Medicaments (300490, 300410, 300420) and antibiotics (294190): a large formulation base exists, one EU-approved site alone reporting 206 million units/yr. The gap is portfolio and imported active ingredients, which is a different programme from building capacity.
 
@@ -33,9 +33,9 @@ Reading this correctly: Egypt both imports USD 777 m of semi-finished steel and 
 
 ## The chain that deserves the first technical study
 
-Polyester: PTA (imported, USD 336 m) plus MEG (imported, USD 166 m) plus a verified fibre and filament producer (Misrayon) plus a fabric import bill of USD 301 m in knitted and pile fabrics and USD 115 m in woven synthetics.
+Polyester: PTA (imported, USD 111.44 m in 2024) plus MEG (imported, USD 166.31 m in 2024) plus a verified fibre and filament producer (Misrayon) plus a fabric import bill of USD 301 m in knitted and pile fabrics and USD 115 m in woven synthetics.
 
-Every link is documented. The missing link is upstream: no PTA plant and no MEG unit were verified in Egypt. That makes the polyester chain the clearest case in the whole dataset for a serious pre-feasibility study, and it is a study, not a claim.
+Every link is documented. The missing link is upstream: no operating PTA plant or MEG unit was verified in Egypt. Report 17 updates the 2024 trade values, adds product-specific 2025 data, examines the announced Red Sea project and sets out the evidence gate required before any investment recommendation.
 
 ## What is not in this report
 
