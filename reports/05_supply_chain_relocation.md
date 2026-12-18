@@ -21,7 +21,7 @@ That combination, component export strength with finished-goods import dominance
 | Question | Evidence needed | Holder | Status |
 |---|---|---|---|
 | How much production relocated to Egypt in 2020-2025, by sector and origin country | project-level FDI announcements with capex and jobs | GAFI, fDi Markets, UNCTAD | GAP |
-| Which imported products come from a single dominant origin, indicating concentration risk | partner-level import data by HS6 | UN Comtrade partner dimension | IN PROGRESS (partner pull scheduled; `data/csv/partner_concentration_hs6.csv`) |
+| Which imported products come from a single dominant origin, indicating concentration risk | partner-level import data by HS6 | UN Comtrade partner dimension | DONE for the 39 largest candidates: median top-3 share 72%, several textile inputs above 90% from China (`data/csv/partner_concentration_hs6.csv`) |
 | Whether Egypt's export growth in components reflects relocation or existing contracts | contract and buyer data from the exporting firms | FEI chambers, company disclosures | GAP |
 | Cost of relocation to Egypt versus Morocco, Turkey and Vietnam | wage, energy, logistics and tax comparison at product level | this study partially; see report 7 | PARTIAL |
 

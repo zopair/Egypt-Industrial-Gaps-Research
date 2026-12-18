@@ -56,6 +56,22 @@ Selection rules are in `methodology/methodology.md`. Result: 147 HS6 codes, USD 
 - **Some imports are climate-bound.** Palm oil and sunflower oil cannot be grown at scale in Egypt. `MOVE_UPSTREAM` here means refining and blending capacity, not cultivation.
 - **Some are assembly decisions.** Cars at USD 2,396 m across two engine classes are a policy choice about local assembly content, not a missing capability.
 
+## Supplier concentration on the largest candidates
+
+Partner-level detail was retrieved for the 40 largest candidates (39 returned full partner rows, one hit the API rate limit and is marked `GAP`). Dataset: `data/csv/partner_concentration_hs6.csv`.
+
+The median top-three supplier share across those 39 products is **72%**. The most concentrated are industrial inputs, not consumer goods:
+
+| HS6 | Product | Top supplier | Top-1 share | Top-3 share | HHI |
+|---|---|---|---|---|---|
+| 600690 | Knitted or crocheted fabrics | China | 95.2% | 98.0% | 0.906 |
+| 540246 | Synthetic filament yarn | China | 93.4% | 98.9% | 0.874 |
+| 540247 | Synthetic filament yarn | China | 89.5% | 97.4% | 0.805 |
+| 291739 | Aromatic polycarboxylic acids | China | 83.5% | 96.0% | 0.707 |
+| 151190 | Palm oil and fractions | Indonesia | 65.2% | 99.9% | 0.545 |
+
+A single-origin share above 90% on a textile input is a supply risk that the import value alone does not show, and it is also the strongest case for localisation: the alternative supplier is not another country, it is a domestic plant.
+
 ## Data gaps that block the next step
 
 No public HS6 production register exists. Until DR-001 and DR-002 in `data/csv/data_gap_register.csv` are answered, every statement about substitution capacity is a hypothesis. The verification stage is in report 3.
