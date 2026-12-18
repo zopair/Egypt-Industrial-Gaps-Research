@@ -1,0 +1,42 @@
+egypt_trade_hs6_series.csv rows: 32694
+  duplicate (hs6, year, flow) keys: 0
+  malformed HS6 codes: 0
+  export 2020: 3070 HS6 codes
+  export 2023: 3338 HS6 codes
+  export 2024: 3326 HS6 codes
+  import 2020: 4502 HS6 codes
+  import 2021: 4492 HS6 codes
+  import 2022: 4646 HS6 codes
+  import 2023: 4613 HS6 codes
+  import 2024: 4707 HS6 codes
+  rows missing source_query or access_date: 0
+  2020 import total: series 70436788935.09 vs totals file 70436788935.09 (0.0000% diff) OK
+  2021 import total: series 89206204635.31 vs totals file 89206204635.31 (0.0000% diff) OK
+  2022 import total: series 96188945660.23 vs totals file 96188945660.23 (0.0000% diff) OK
+  2023 import total: series 84217629481.74 vs totals file 84217629481.74 (0.0000% diff) OK
+  2024 import total: series 94697971473.44 vs totals file 94697971473.44 (0.0000% diff) OK
+import_substitution_candidates.csv rows: 147, duplicate ids: 0
+   status mix: {'OFFICIAL_REPORTED': 147}
+export_opportunities.csv rows: 300, duplicate ids: 0
+   status mix: {'OFFICIAL_REPORTED': 300}
+factory_capability_verification.csv rows: 4, duplicate ids: 0
+   status mix: {'COMPANY_REPORTED': 2, 'GAP': 2}
+data_gap_register.csv rows: 6, duplicate ids: 0
+   status mix: {'GAP': 6}
+policy_actions.csv rows: 6, duplicate ids: 0
+   status mix: {'ANALYST_CLASSIFICATION': 6}
+cost_benchmarks.csv rows: 11, duplicate ids: 0
+   status mix: {'UNVERIFIED_PENDING_PRIMARY': 2, 'SECONDARY_AGGREGATOR': 3, 'ESTIMATE': 1, 'OFFICIAL_REPORTED': 2, 'GAP': 3}
+legal_incentives.csv rows: 3, duplicate ids: 0
+   status mix: {'UNVERIFIED_PARTIAL': 1, 'GAP': 1, 'OFFICIAL_REPORTED': 1}
+bottleneck_register.csv rows: 3, duplicate ids: 0
+   status mix: {'OFFICIAL_REPORTED': 1, 'GAP': 1, 'UNVERIFIED': 1}
+fx_savings_gross_net.csv rows: 10, duplicate ids: 0
+   status mix: {'GAP': 10}
+conversion_matrix.csv rows: 2, duplicate ids: 0
+   status mix: {'COMPANY_REPORTED': 2}
+candidates classified PRIMARY_COMMODITY (must be 0): 0
+source ids referenced: 17, missing from registry: none
+
+FAILURES: 0
+RESULT: PASS

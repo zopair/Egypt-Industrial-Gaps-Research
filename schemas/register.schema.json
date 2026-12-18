@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/zopair/Egypt-Industrial-Gaps-Research/schemas/register.schema.json",
+  "title": "Egypt Industrial Gaps Research register row",
+  "description": "Common contract for every register file in data/csv/. A row must be able to say what it does not know.",
+  "type": "object",
+  "required": ["data_status"],
+  "properties": {
+    "data_status": {
+      "type": "string",
+      "enum": ["OFFICIAL_REPORTED", "MIRROR_REPORTED", "COMPANY_REPORTED", "SECONDARY_AGGREGATOR",
+               "OFFICIAL_REFERENCE", "MARKET_RATE_MEDIUM_CONFIDENCE", "ESTIMATE", "PROJECTION",
+               "UNVERIFIED", "UNVERIFIED_PARTIAL", "UNVERIFIED_PENDING_PRIMARY", "GAP",
+               "LEAD_ONLY", "NOT_COMPUTABLE_FROM_PUBLIC_DATA", "ANALYST_CLASSIFICATION"]
+    },
+    "confidence": { "type": "string", "enum": ["HIGH", "MEDIUM", "LOW", "UNKNOWN"] },
+    "source_id": { "type": "string", "pattern": "^SRC-[0-9]{3}$" },
+    "source_url": { "type": "string", "format": "uri" },
+    "access_date": { "type": "string", "format": "date" },
+    "notes": { "type": "string" }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "data_status": { "const": "GAP" } }, "required": ["data_status"] },
+      "then": { "required": ["notes"], "properties": { "notes": { "minLength": 15 } } }
+    }
+  ]
+}

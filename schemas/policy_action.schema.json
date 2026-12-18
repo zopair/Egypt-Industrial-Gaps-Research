@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/zopair/Egypt-Industrial-Gaps-Research/schemas/policy_action.schema.json",
+  "title": "Policy action",
+  "description": "Every recommendation must be convertible into one government action with an owner, a cost status, a duration and a KPI.",
+  "type": "object",
+  "required": ["action_id", "recommendation", "responsible_body", "cost_status", "duration", "kpi"],
+  "properties": {
+    "action_id": { "type": "string", "pattern": "^PA-[0-9]{2}$" },
+    "recommendation": { "type": "string", "minLength": 20 },
+    "responsible_body": { "type": "string" },
+    "cost_estimate": { "type": "string" },
+    "cost_status": { "type": "string", "enum": ["ESTIMATE_ZERO_BUDGET", "NOT_COSTED", "COSTED_VERIFIED"] },
+    "duration": { "type": "string" },
+    "kpi": { "type": "string" },
+    "kpi_baseline": { "type": "string" },
+    "linked_evidence": { "type": "string" },
+    "status": { "type": "string", "enum": ["PROPOSED", "ACCEPTED", "IN_PROGRESS", "DONE", "DROPPED"] }
+  }
+}

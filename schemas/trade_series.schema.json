@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/zopair/Egypt-Industrial-Gaps-Research/schemas/trade_series.schema.json",
+  "title": "Egypt HS6 trade series row",
+  "type": "object",
+  "required": ["hs6", "year", "flow", "value_usd", "data_status", "source_query", "access_date"],
+  "properties": {
+    "hs6": { "type": "string", "pattern": "^[0-9]{6}$" },
+    "hs6_description": { "type": "string" },
+    "year": { "type": "integer", "minimum": 1990, "maximum": 2030 },
+    "flow": { "type": "string", "enum": ["import", "export"] },
+    "value_usd": { "type": ["number", "string"] },
+    "net_weight_kg": { "type": ["number", "string"] },
+    "unit_value_usd_per_kg": { "type": ["number", "string"] },
+    "value_flag": { "type": "string", "enum": ["REPORTED", "ESTIMATED_BY_REPORTER"] },
+    "data_status": { "type": "string", "enum": ["OFFICIAL_REPORTED", "MIRROR_REPORTED"] },
+    "source_query": { "type": "string" },
+    "access_date": { "type": "string", "format": "date" }
+  }
+}

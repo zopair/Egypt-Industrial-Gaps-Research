@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/zopair/Egypt-Industrial-Gaps-Research/schemas/data_gap.schema.json",
+  "title": "Data gap request",
+  "type": "object",
+  "required": ["request_id", "data_needed", "holder_institution", "priority", "status"],
+  "properties": {
+    "request_id": { "type": "string", "pattern": "^DR-[0-9]{3}$" },
+    "data_needed": { "type": "string", "minLength": 10 },
+    "why_it_matters": { "type": "string" },
+    "holder_institution": { "type": "string" },
+    "request_channel": { "type": "string" },
+    "format_requested": { "type": "string" },
+    "priority": { "type": "string", "enum": ["HIGH", "MEDIUM", "LOW"] },
+    "blocking_which_analysis": { "type": "string" },
+    "status": { "type": "string", "enum": ["NOT_SENT", "SENT", "RECEIVED", "REFUSED"] }
+  }
+}
