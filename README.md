@@ -40,9 +40,9 @@ Source: UN Comtrade public preview API, reporter 818, partner 0, HS 6-digit, acc
 
 - Imports 2024: **USD 94.70 bn**; exports **USD 44.85 bn**; goods deficit **USD 49.85 bn**, the widest of the five years.
 - Export series: USD 29.32 bn (2020), 43.64 (2021), 52.12 (2022), 42.55 (2023), 44.85 (2024).
-- **147** screened import-substitution candidates worth **USD 27.5 bn (29.0% of 2024 imports)**, of which **2** products reached verified domestic capability.
+- **147** screened import-substitution candidates worth **USD 27.5 bn (29.0% of 2024 imports)**, of which **1** product is class A (product form matched) and **20** are class B (partial or specification-limited domestic capability).
 - **300** export lines above USD 20 m, with the sustained industrial growth clusters identified.
-- **6** official data requests, **6** policy actions with owner, cost status, duration and KPI.
+- **9** government data-request documents in Arabic and English; **6** policy actions with owner, cost status, duration and KPI.
 
 ## Repository map
 
@@ -54,9 +54,9 @@ data/csv/      egypt_trade_hs6_series.csv (39,153 rows), totals, chapter and HS6
                legal_incentives.csv, bottleneck_register.csv, data_gap_register.csv,
                policy_actions.csv
 data/json/     dataset metadata and FX reference
-reports/       01-13 analytical reports (see reports/README.md)
+reports/       01-16 analytical reports (see reports/README.md)
 policy_paper/  ministerial brief EN/AR, detailed paper EN/AR, zero-budget reform agenda
-sources/       source registry (19 sources), data quality register
+sources/       source registry (32 referenced source IDs), data quality register
 methodology/   methodology, scoring model, limitations
 schemas/       JSON schemas for the trade series and every register
 scripts/       validate_datasets.py (run locally; GitHub Actions billing is stopped)
@@ -66,8 +66,8 @@ scripts/       validate_datasets.py (run locally; GitHub Actions billing is stop
 
 `python3 scripts/validate_datasets.py` runs locally and prints locally measured results, saved in `validation_output.txt`:
 
-- 39,153 trade rows, 0 duplicate (hs6, year, flow) keys, 0 malformed HS6 codes, 0 rows without provenance.
-- Series sums match the published totals exactly for every import year (0.0000% difference).
+- 39,153 trade rows, 0 duplicate (hs6, year, flow) keys, 0 malformed HS6 codes, 0 rows without provenance. These checks establish internal consistency and traceability, not independent truth of the underlying customs declarations.
+- Series sums match the repository's published totals exactly for every import year (0.0000% difference). This is an internal reconciliation; no independent mirror-data reconciliation or audit against Egyptian Customs records has been completed.
 - 147 candidates, 0 classified as primary commodities (the screen excludes them by design).
 - All registers: 0 duplicate ids, and every `GAP` row carries a note naming what is missing.
 - Every `SRC-` id referenced by any dataset exists in the source registry.
@@ -80,7 +80,7 @@ Phase 2 corrects phase 1 in public (`CORRECTIONS.md`) and adds the verification 
 |---|---|
 | `data/csv/industrial_capacity_verification.csv` | All 147 candidates, one row each, class A-E with producer, proven capacity, product-match assessment, raw materials, lines, conversion potential, time, confidence and source |
 | `data/csv/egyptian_manufacturers.csv` | 18 named manufacturers with products, published capacity, HS6 links and source |
-| `data/csv/import_substitution_verified.csv` | The 21 products with verified domestic capability (1 class A, 20 class B) |
+| `data/csv/import_substitution_verified.csv` | 21 products with evidenced domestic capability (1 class A, 20 class B); B does not mean exact specification or volume fully proven |
 | `data/csv/domestic_supply_gaps.csv` | 35 products with a verified or plausible capability, the constraint and the evidence needed |
 | `data/csv/factory_conversion_opportunities.csv` | 14 products where a line type exists in Egypt and conversion is plausible |
 | `data/csv/industrial_export_targets.csv` | Export targets tied to verified capability, with every tariff and demand field marked GAP until an official reference exists |
@@ -94,5 +94,5 @@ Verification result: **class A 1, class B 20, class C 14, class D 34, class E 78
 
 - Egypt's 2025 annual HS6 data was not published in Comtrade at the access date, so 2025/2026 figures are `PROJECTION` or absent.
 - ITC Trade Map and Market Access Map require registration and are excluded by design; official alternatives are named in the source registry.
-- No public HS6-linked production or capacity register exists; the capability stage verified 2 products and left 141 candidates untouched, and says so.
+- No public HS6-linked production or capacity register exists. Phase 2 assigned one evidence class to all 147 candidates: A 1, B 20, C 14, D 34, E 78. Class E means no public evidence was located, not that domestic production does not exist.
 - Industrial gas prices, Moroccan and Vietnamese wages, clearance times and industrial finance series are recorded as `GAP`, not estimated.
