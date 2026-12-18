@@ -90,7 +90,11 @@ Phase 2 corrects phase 1 in public (`CORRECTIONS.md`) and adds the verification 
 
 Verification result: **class A 1, class B 20, class C 14, class D 34, class E 78**. Phase 1 claimed 2 verified products; under product-match review one of those claims (HS 720719 via Ezz Steel) failed and was replaced by a different, documented producer (Suez Steel round billets), and the second (ethylene glycol via SIDPEC ethylene) was downgraded to class D.
 
-## Phase 3: polyester-chain feasibility screen\n\nReport 17 reconciles PTA (HS 291736) and MEG (HS 290531) import evidence, adds product-specific 2025 trade observations, documents downstream PET capacity, and assesses the announced Red Sea petrochemical project. The report does not claim operating PTA/MEG capacity, net FX savings, project commissioning or investment viability.\n\n## Known limits
+## Phase 3: polyester-chain feasibility screen
+
+Report 17 reconciles PTA (HS 291736) and MEG (HS 290531) import evidence, adds product-specific 2025 trade observations, documents downstream PET capacity, and assesses the announced Red Sea petrochemical project. The report does not claim operating PTA/MEG capacity, net FX savings, project commissioning or investment viability.
+
+## Known limits
 
 - The complete repository HS6 series currently ends in 2024. Product-specific 2025 PTA (291736) and MEG (290531) figures were separately retrieved from WITS/UN Comtrade and documented in report 17; this does not constitute a complete 2025 national series.
 - ITC Trade Map and Market Access Map require registration and are excluded by design; official alternatives are named in the source registry.
