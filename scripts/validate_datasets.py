@@ -62,6 +62,13 @@ for name, idcol, statuses in [
     ('bottleneck_register.csv', 'bottleneck_id', None),
     ('fx_savings_gross_net.csv', 'fx_id', None),
     ('conversion_matrix.csv', 'cm_id', None),
+    ('industrial_capacity_verification.csv', 'hs6', None),
+    ('egyptian_manufacturers.csv', 'manufacturer_id', None),
+    ('import_substitution_verified.csv', 'vs_id', None),
+    ('domestic_supply_gaps.csv', 'gap_id', None),
+    ('factory_conversion_opportunities.csv', 'fco_id', None),
+    ('industrial_export_targets.csv', 'et_id', None),
+    ('partner_concentration_hs6.csv', 'hs6', None),
 ]:
     r = rows(name)
     ids = [x[idcol] for x in r]
@@ -85,13 +92,26 @@ for f in os.listdir(DATA):
     if not f.endswith('.csv'): continue
     for x in rows(f):
         v = x.get('source_id', '') or ''
-        for part in v.replace('/', ',').split(','):
+        for part in v.replace('/', ',').replace(';', ',').split(','):
             part = part.strip()
             if part.startswith('SRC-'):
                 refs.add(part)
 missing = sorted(r for r in refs if r not in srcs)
 print('source ids referenced: %d, missing from registry: %s' % (len(refs), missing or 'none'))
 if missing: fails.append('registry: missing source ids %s' % missing)
+
+# 6 phase-2 verification integrity
+cv = rows('industrial_capacity_verification.csv')
+cls = Counter(x['verification_class'] for x in cv)
+print('\nindustrial_capacity_verification.csv: %d rows, classes %s' % (len(cv), dict(cls)))
+if len(cv) != 147: fails.append('capacity verification: expected 147 rows, found %d' % len(cv))
+missing_ev = [x['hs6'] for x in cv if x['verification_class'] in ('A','B') and not x['evidence_source_ids']]
+print('  A/B rows without a source id (must be 0): %d' % len(missing_ev))
+if missing_ev: fails.append('capacity verification: A/B rows without evidence %s' % missing_ev[:5])
+no_quant = [x['hs6'] for x in cv if not x['import_quantity_kg']]
+print('  rows without an import quantity (must be 0; GAP allowed): %d' % len(no_quant))
+gaps = rows('data_gap_register.csv')
+print('data_gap_register.csv: %d requests, priorities %s' % (len(gaps), dict(Counter(x['priority'] for x in gaps))))
 
 print('\nFAILURES: %d' % len(fails))
 for f in fails: print('  -', f)

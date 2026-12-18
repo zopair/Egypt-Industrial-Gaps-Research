@@ -23,8 +23,8 @@ export_opportunities.csv rows: 300, duplicate ids: 0
    status mix: {'OFFICIAL_REPORTED': 300}
 factory_capability_verification.csv rows: 4, duplicate ids: 0
    status mix: {'COMPANY_REPORTED': 2, 'GAP': 2}
-data_gap_register.csv rows: 6, duplicate ids: 0
-   status mix: {'GAP': 6}
+data_gap_register.csv rows: 9, duplicate ids: 0
+   status mix: {'GAP': 9}
 policy_actions.csv rows: 6, duplicate ids: 0
    status mix: {'ANALYST_CLASSIFICATION': 6}
 cost_benchmarks.csv rows: 11, duplicate ids: 0
@@ -37,8 +37,27 @@ fx_savings_gross_net.csv rows: 10, duplicate ids: 0
    status mix: {'GAP': 10}
 conversion_matrix.csv rows: 2, duplicate ids: 0
    status mix: {'COMPANY_REPORTED': 2}
+industrial_capacity_verification.csv rows: 147, duplicate ids: 0
+   status mix: {'COMPANY_REPORTED': 33, 'ANALYST_CLASSIFICATION': 42, 'GAP': 72}
+egyptian_manufacturers.csv rows: 18, duplicate ids: 0
+   status mix: {'COMPANY_REPORTED': 13, 'SECONDARY_AGGREGATOR': 5}
+import_substitution_verified.csv rows: 21, duplicate ids: 0
+   status mix: {'COMPANY_REPORTED': 21}
+domestic_supply_gaps.csv rows: 35, duplicate ids: 0
+   status mix: {'ANALYST_CLASSIFICATION': 35}
+factory_conversion_opportunities.csv rows: 14, duplicate ids: 0
+   status mix: {'ANALYST_CLASSIFICATION': 14}
+industrial_export_targets.csv rows: 7, duplicate ids: 0
+   status mix: {'GAP': 7}
+partner_concentration_hs6.csv rows: 39, duplicate ids: 0
+   status mix: {'OFFICIAL_REPORTED': 39}
 candidates classified PRIMARY_COMMODITY (must be 0): 0
-source ids referenced: 17, missing from registry: none
+source ids referenced: 32, missing from registry: none
+
+industrial_capacity_verification.csv: 147 rows, classes {'B': 20, 'E': 78, 'D': 34, 'A': 1, 'C': 14}
+  A/B rows without a source id (must be 0): 0
+  rows without an import quantity (must be 0; GAP allowed): 0
+data_gap_register.csv: 9 requests, priorities {'HIGH': 6, 'MEDIUM': 3}
 
 FAILURES: 0
 RESULT: PASS

@@ -60,6 +60,18 @@ net_saving = gross_import_value
 
 The coefficients needed to compute this per HS6 (input-output coefficients, imported content share, capital equipment import intensity) are not published at product level in accessible sources. `data/csv/fx_savings_gross_net.csv` therefore reports gross values from official data and marks every net field `GAP` with the coefficient that is missing, rather than inventing a ratio. The method and the exact request that would fill it are in `sources/data_quality_register.csv` and `data/csv/data_gap_register.csv` (DR-001, DR-002, DR-004).
 
+## Phase-2 verification classes
+
+| Class | Definition | Evidence required |
+|---|---|---|
+| A | Proven matching domestic production | A named producer, the product form or specification, and a capacity or output figure |
+| B | Partial or insufficient domestic production | A named producer with capacity, but the specific specification, grade or volume coverage is not established |
+| C | An existing line type in Egypt could be converted | The process family operates in Egypt; no producer of the specific line verified |
+| D | Manufacturable but unproven | Technically established elsewhere, tradable inputs, no Egyptian producer found; needs a technical study |
+| E | Insufficient evidence | No producer evidence located. **This is a statement about public evidence, not about Egyptian industry** |
+
+A product reaches A or B only after a product-match check: the producer's documented output must be the form the tariff line covers. The worked example is HS 720719, where a plant's existence was not enough and a different producer's round-billet casting settled it (see `CORRECTIONS.md` C-01).
+
 ## Reproducibility
 
 `scripts/validate_datasets.py` runs locally (GitHub Actions billing is stopped on this account) and prints, for each dataset: row count, key uniqueness, year coverage, null share on critical fields, and the sum of import values against the published total. Results are reported in the repository README and in the final report as locally measured.

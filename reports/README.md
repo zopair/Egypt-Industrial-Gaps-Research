@@ -16,4 +16,8 @@
 | 12 | 12_employment_and_skills.md | No Egyptian labour quantity is stated; the one decision available without the missing data |
 | 13 | 13_policy_impact_and_scenarios.md | Three scenarios as arithmetic on a stated assumption, gross versus net, and what makes them real |
 
+| 14 | 14_industrial_capacity_verification.md | All 147 products classified A-E with evidence, and the corrections to phase 1 |
+| 15 | 15_factory_conversion_opportunities.md | The 14 conversion candidates and what a conversion actually requires |
+| 16 | 16_verified_import_substitution.md | What can be claimed today, and the polyester chain that deserves the first study |
+
 Every report states the `data_status` of its numbers. Read `methodology/limitations.md` before quoting any figure.
