@@ -72,6 +72,24 @@ scripts/       validate_datasets.py (run locally; GitHub Actions billing is stop
 - All registers: 0 duplicate ids, and every `GAP` row carries a note naming what is missing.
 - Every `SRC-` id referenced by any dataset exists in the source registry.
 
+## Phase 2: capacity verification programme
+
+Phase 2 corrects phase 1 in public (`CORRECTIONS.md`) and adds the verification layer:
+
+| File | Content |
+|---|---|
+| `data/csv/industrial_capacity_verification.csv` | All 147 candidates, one row each, class A-E with producer, proven capacity, product-match assessment, raw materials, lines, conversion potential, time, confidence and source |
+| `data/csv/egyptian_manufacturers.csv` | 18 named manufacturers with products, published capacity, HS6 links and source |
+| `data/csv/import_substitution_verified.csv` | The 21 products with verified domestic capability (1 class A, 20 class B) |
+| `data/csv/domestic_supply_gaps.csv` | 35 products with a verified or plausible capability, the constraint and the evidence needed |
+| `data/csv/factory_conversion_opportunities.csv` | 14 products where a line type exists in Egypt and conversion is plausible |
+| `data/csv/industrial_export_targets.csv` | Export targets tied to verified capability, with every tariff and demand field marked GAP until an official reference exists |
+| `reports/14`, `15`, `16` | Verification, conversion opportunities, verified substitution |
+| `policy_paper/EGYPT_INDUSTRIAL_DATA_REQUEST_FRAMEWORK_EN.md` / `_AR.md` | Nine ready-to-send government data requests |
+| `policy_paper/PHASE_2_EXECUTIVE_FINDINGS_AR.md` | Arabic executive findings |
+
+Verification result: **class A 1, class B 20, class C 14, class D 34, class E 78**. Phase 1 claimed 2 verified products; under product-match review one of those claims (HS 720719 via Ezz Steel) failed and was replaced by a different, documented producer (Suez Steel round billets), and the second (ethylene glycol via SIDPEC ethylene) was downgraded to class D.
+
 ## Known limits
 
 - Egypt's 2025 annual HS6 data was not published in Comtrade at the access date, so 2025/2026 figures are `PROJECTION` or absent.

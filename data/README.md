@@ -21,6 +21,13 @@ All files are CSV (UTF-8, comma separated, header row). Each row carries `data_s
 | `csv/data_gap_register.csv` | 6 | request | Official data requests with holder, channel, format, priority and status |
 | `csv/policy_actions.csv` | 6 | action | Each recommendation with owner, cost status, duration and KPI |
 
+| `csv/industrial_capacity_verification.csv` | 147 | HS6 | One row per candidate: producer, proven capacity, utilisation (GAP), product match, raw materials, lines, conversion potential, investment (GAP), time, class A-E, confidence, sources |
+| `csv/egyptian_manufacturers.csv` | 18 | manufacturer | Named producers with products, published capacity, HS6 links, operating status and source |
+| `csv/import_substitution_verified.csv` | 21 | product | The verified subset: 1 class A and 20 class B |
+| `csv/domestic_supply_gaps.csv` | 35 | product | Verified or plausible capability, binding constraint and the evidence still needed |
+| `csv/factory_conversion_opportunities.csv` | 14 | product | Class C conversion candidates with technical risk and next step |
+| `csv/industrial_export_targets.csv` | 7 | product | Export targets tied to capability, with tariff, demand and origin fields marked GAP |
+
 ## Reading rules
 
 1. A row with `data_status = GAP` is a stated absence. Its `notes` says what is missing; it is never a zero.
