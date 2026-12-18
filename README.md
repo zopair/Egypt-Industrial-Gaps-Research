@@ -54,8 +54,8 @@ data/csv/      egypt_trade_hs6_series.csv (39,153 rows), totals, chapter and HS6
                legal_incentives.csv, bottleneck_register.csv, data_gap_register.csv,
                policy_actions.csv
 data/json/     dataset metadata and FX reference
-reports/       01-16 analytical reports (see reports/README.md)
-policy_paper/  ministerial brief EN/AR, detailed paper EN/AR, zero-budget reform agenda
+reports/       01-17 analytical reports (see reports/README.md)
+policy_paper/  ministerial brief EN/AR, detailed paper EN/AR, phase findings EN/AR, zero-budget reform agenda
 sources/       source registry (32 referenced source IDs), data quality register
 methodology/   methodology, scoring model, limitations
 schemas/       JSON schemas for the trade series and every register
@@ -90,9 +90,13 @@ Phase 2 corrects phase 1 in public (`CORRECTIONS.md`) and adds the verification 
 
 Verification result: **class A 1, class B 20, class C 14, class D 34, class E 78**. Phase 1 claimed 2 verified products; under product-match review one of those claims (HS 720719 via Ezz Steel) failed and was replaced by a different, documented producer (Suez Steel round billets), and the second (ethylene glycol via SIDPEC ethylene) was downgraded to class D.
 
+## Phase 3: polyester-chain feasibility screen
+
+Report 17 reconciles PTA (HS 291736) and MEG (HS 290531) import evidence, adds product-specific 2025 trade observations, documents downstream PET capacity, and assesses the announced Red Sea petrochemical project. The report does not claim operating PTA/MEG capacity, net FX savings, project commissioning or investment viability.
+
 ## Known limits
 
-- Egypt's 2025 annual HS6 data was not published in Comtrade at the access date, so 2025/2026 figures are `PROJECTION` or absent.
+- The complete repository HS6 series currently ends in 2024. Product-specific 2025 PTA (291736) and MEG (290531) figures were separately retrieved from WITS/UN Comtrade and documented in report 17; this does not constitute a complete 2025 national series.
 - ITC Trade Map and Market Access Map require registration and are excluded by design; official alternatives are named in the source registry.
-- No public HS6-linked production or capacity register exists. Phase 2 assigned one evidence class to all 147 candidates: A 1, B 20, C 14, D 34, E 78. Class E means no public evidence was located, not that domestic production does not exist.
+- No public HS6-linked production or capacity register exists. Phase 2 assigned one evidence class to all 147 candidates: A 1, B 20, C 14, D 34, E 78. Class E means no public evidence was located, not that domestic production does not exist. Report 17 also identifies a major 2024 PTA discrepancy between Egypt-reported and partner-reported trade data; it remains unresolved.
 - Industrial gas prices, Moroccan and Vietnamese wages, clearance times and industrial finance series are recorded as `GAP`, not estimated.

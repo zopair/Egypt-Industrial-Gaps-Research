@@ -18,6 +18,6 @@
 
 | 14 | 14_industrial_capacity_verification.md | All 147 products classified A-E with evidence, and the corrections to phase 1 |
 | 15 | 15_factory_conversion_opportunities.md | The 14 conversion candidates and what a conversion actually requires |
-| 16 | 16_verified_import_substitution.md | What can be claimed today, and the polyester chain that deserves the first study |
+| 16 | 16_verified_import_substitution.md | What can be claimed today, and the polyester chain that deserves the first study |\n| 17 | 17_polyester_chain_feasibility_screen.md | PTA/MEG import reconciliation, downstream assets, announced Red Sea project and investment-readiness gate |
 
 Every report states the `data_status` of its numbers. Read `methodology/limitations.md` before quoting any figure.

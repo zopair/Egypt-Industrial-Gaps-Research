@@ -10,7 +10,7 @@ Dataset: `data/csv/industrial_capacity_verification.csv` (one row per HS6, 147 r
 | B | Partial or insufficient domestic production | 20 | see dataset |
 | C | An existing line type in Egypt could be converted | 14 | see dataset |
 | D | Manufacturable but unproven; needs a technical study | 34 | see dataset |
-| E | Insufficient evidence | 77 | see dataset |
+| E | Insufficient evidence | 78 | see dataset |
 
 **Class A is one product, and it is one more than phase 1 could justify on the evidence it had used.** That is the honest state: 21 products have some verified domestic capability (A plus B), 14 more sit in a conversion category where the process type exists in Egypt, and 112 have no verified producer.
 
@@ -28,7 +28,7 @@ A product reaches class A or B only when a source states that a named Egyptian c
 
 Phase 1 had credited this line to Ezz Steel on the strength of a steel plant existing. Ezz's documented semi-products are square and rectangular, so that claim would not have held under product-match review. The correction is in `CORRECTIONS.md` C-01.
 
-## Class B: 21 products where domestic industry exists but does not cover the import
+## Class B: 20 products where domestic industry exists but does not cover the import
 
 | HS6 | Product | Verified capability | What is unproven |
 |---|---|---|---|
@@ -52,9 +52,9 @@ Knitted and pile fabrics, woven synthetic fabrics, folding cartons, some paper g
 
 Class D (34 products) covers chemicals and capital goods where manufacture is technically established but no Egyptian producer was found: polypropylene, acrylic polymers, PTA, MEG, ferro-silico-manganese, aluminium oxide, soda ash, titanium dioxide, lubricating additives, some machinery and instruments.
 
-Class E (77 products) has no producer evidence at all. This includes the largest single candidate, medicaments at USD 2.34 bn, where the industry is verified but the product-level mapping is not, and refined copper cathodes at USD 1.24 bn, where the verified capability is downstream rod.
+Class E (78 products) has no producer evidence at all. This includes the largest single candidate, medicaments at USD 2.34 bn, where the industry is verified but the product-level mapping is not, and refined copper cathodes at USD 1.24 bn, where the verified capability is downstream rod.
 
-**Class E is not a finding that Egypt does not produce the product.** It is a finding that public evidence does not establish who does. The 77 rows name the request that would settle it.
+**Class E is not a finding that Egypt does not produce the product.** It is a finding that public evidence does not establish who does. The 78 rows name the request that would settle it.
 
 ## What is still missing, and from whom
 
