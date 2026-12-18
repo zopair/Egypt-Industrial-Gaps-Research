@@ -4,7 +4,7 @@ All files are CSV (UTF-8, comma separated, header row). Each row carries `data_s
 
 | File | Rows | Grain | What it is |
 |---|---|---|---|
-| `csv/egypt_trade_hs6_series.csv` | 32,694 | HS6 x year x flow | Egypt imports 2020-2024 and exports 2020, 2023, 2024, partner World. Value, net weight, quantity, derived unit value, reporter estimate flags, exact query, access date |
+| `csv/egypt_trade_hs6_series.csv` | 39,153 | HS6 x year x flow | Egypt imports and exports 2020-2024, partner World. Value, net weight, quantity, derived unit value, reporter estimate flags, exact query, access date |
 | `csv/egypt_trade_totals.csv` | 5 | year | Import, export and balance totals with HS6 counts, for cross-checking the series |
 | `csv/egypt_trade_hs2_aggregates.csv` | 485 | HS2 x year | Chapter roll-up of the series |
 | `csv/hs2_chapter_profile_2024.csv` | 97 | HS2 | 2024 chapter profile with family, substitution class and export/import balance |

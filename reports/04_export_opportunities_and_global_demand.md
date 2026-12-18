@@ -4,7 +4,9 @@ Export values: Egypt official customs data, UN Comtrade reporter 818, partner Wo
 
 ## Coverage note
 
-Exports were retrieved for 2020, 2023 and 2024. 2021 and 2022 were not retrieved before the anonymous API quota was exhausted, so year-on-year growth is computed only for 2023 to 2024 and the five-year CAGR only for 2020 to 2024 where a 2020 record exists. Where it does not, the field is blank rather than assumed.
+Exports were retrieved for all five years 2020-2024 (3,070 to 3,338 HS6 codes per year). Year-on-year growth is computed for 2023 to 2024 and the five-year CAGR for 2020 to 2024 where a 2020 record exists; where it does not, the field is blank rather than assumed.
+
+Export totals: USD 29.32 bn (2020), 43.64 (2021), 52.12 (2022), 42.55 (2023), 44.85 (2024). The 2022 peak has not been recovered.
 
 ## Egypt's largest 2024 exports
 

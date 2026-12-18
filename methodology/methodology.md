@@ -25,7 +25,7 @@ Produce an evidence base that a minister can act on: what Egypt imports, from wh
 ## Five-year series
 
 Imports: 2020, 2021, 2022, 2023, 2024 (4,492 to 4,707 HS6 codes per year).
-Exports: 2020, 2023, 2024 retrieved; 2021 and 2022 pending at the time of writing because the anonymous quota was exhausted mid-retrieval. The gap is recorded in the data quality register, not filled with an estimate.
+Exports: 2020, 2021, 2022, 2023, 2024 (3,070 to 3,338 HS6 codes per year). Total series: 39,153 rows. Export years 2021 and 2022 were retrieved after the first pass, when the anonymous quota replenished; nothing was interpolated at any point.
 
 ## Why import size is not a gap
 

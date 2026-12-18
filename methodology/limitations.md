@@ -3,7 +3,7 @@
 ## Trade data
 
 - Egypt's 2025 annual HS6 data was not published in UN Comtrade at the access date (2026-12-18). The series stops at 2024. Any 2025 or 2026 figure in this repository is a `PROJECTION` or is absent.
-- Exports for 2021 and 2022 were not retrieved before the anonymous quota was exhausted. Export growth comparisons therefore use 2020, 2023 and 2024 only, and are labelled as such.
+- The anonymous quota limited how much could be retrieved per session; the full 2020-2024 series for both flows was completed across sessions, so no year is missing in the published data.
 - The public preview endpoint caps each response at 500 rows. Retrieval was batched; the validation script checks per-year HS6 counts and key uniqueness, but a code that Comtrade never returned cannot be detected this way.
 - Reporter-flagged estimated values (`isValueEstimated`, `isQtyEstimated`) are preserved per row. Where the reporter flagged a value, the unit value derived from it is weaker than a reported value.
 - Unit values are derived as value divided by net weight. For codes where weight is not reported, the unit value is blank rather than estimated.

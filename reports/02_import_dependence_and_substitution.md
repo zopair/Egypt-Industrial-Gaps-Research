@@ -6,13 +6,13 @@ All values: Egypt official customs data, UN Comtrade, reporter 818, partner Worl
 
 | Year | Imports, USD bn | Exports, USD bn | Goods balance, USD bn |
 |---|---|---|---|
-| 2020 | 70.44 | 29.32 | -41.12 |
-| 2021 | 89.21 | not retrieved | n/a |
-| 2022 | 96.19 | not retrieved | n/a |
-| 2023 | 84.22 | 42.55 | -41.67 |
+| 2020 | 70.44 | 29.32 | -41.11 |
+| 2021 | 89.21 | 43.64 | -45.57 |
+| 2022 | 96.19 | 52.12 | -44.07 |
+| 2023 | 84.22 | 42.55 | -41.66 |
 | 2024 | 94.70 | 44.85 | -49.85 |
 
-The 2021 and 2022 export totals are missing because the Comtrade anonymous quota was exhausted before those years were retrieved. They are recorded as a gap, not interpolated.
+Exports peaked at USD 52.12 billion in 2022 and have not recovered: 2023 and 2024 are 18% and 14% below that peak. The 2024 deficit is the widest of the five years, wider than 2022 when imports were higher, because exports fell by USD 7.27 billion from the 2022 peak while imports stayed near USD 95 billion.
 
 ## Chapter structure in 2024
 

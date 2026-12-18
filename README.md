@@ -32,13 +32,14 @@ An evidence base on Egypt's industrial import dependence, substitution capacity,
 | Flow | Years | HS6 codes per year | Status |
 |---|---|---|---|
 | Imports (Egypt, partner World) | 2020, 2021, 2022, 2023, 2024 | 4,492 – 4,707 | OFFICIAL_REPORTED |
-| Exports (Egypt, partner World) | 2020, 2023, 2024 | 3,070 – 3,338 | OFFICIAL_REPORTED |
+| Exports (Egypt, partner World) | 2020, 2021, 2022, 2023, 2024 | 3,070 – 3,338 | OFFICIAL_REPORTED |
 
-Source: UN Comtrade public preview API, reporter 818, partner 0, HS 6-digit, access date 2026-12-18. Export years 2021 and 2022 are recorded as a gap: the anonymous API quota was exhausted before they were retrieved, and no value was interpolated.
+Source: UN Comtrade public preview API, reporter 818, partner 0, HS 6-digit, access date 2026-12-18. Both flows are complete for 2020-2024: 39,153 rows in total.
 
 ## Headline results
 
-- Imports 2024: **USD 94.70 bn**; exports **USD 44.85 bn**; goods deficit **USD 49.85 bn**.
+- Imports 2024: **USD 94.70 bn**; exports **USD 44.85 bn**; goods deficit **USD 49.85 bn**, the widest of the five years.
+- Export series: USD 29.32 bn (2020), 43.64 (2021), 52.12 (2022), 42.55 (2023), 44.85 (2024).
 - **147** screened import-substitution candidates worth **USD 27.5 bn (29.0% of 2024 imports)**, of which **2** products reached verified domestic capability.
 - **300** export lines above USD 20 m, with the sustained industrial growth clusters identified.
 - **6** official data requests, **6** policy actions with owner, cost status, duration and KPI.
@@ -46,7 +47,7 @@ Source: UN Comtrade public preview API, reporter 818, partner 0, HS 6-digit, acc
 ## Repository map
 
 ```
-data/csv/      egypt_trade_hs6_series.csv (32,694 rows), totals, chapter and HS6 profiles,
+data/csv/      egypt_trade_hs6_series.csv (39,153 rows), totals, chapter and HS6 profiles,
                import_substitution_candidates.csv, export_opportunities.csv,
                partner_concentration_hs6.csv, factory_capability_verification.csv,
                conversion_matrix.csv, fx_savings_gross_net.csv, cost_benchmarks.csv,
@@ -65,7 +66,7 @@ scripts/       validate_datasets.py (run locally; GitHub Actions billing is stop
 
 `python3 scripts/validate_datasets.py` runs locally and prints locally measured results, saved in `validation_output.txt`:
 
-- 32,694 trade rows, 0 duplicate (hs6, year, flow) keys, 0 malformed HS6 codes, 0 rows without provenance.
+- 39,153 trade rows, 0 duplicate (hs6, year, flow) keys, 0 malformed HS6 codes, 0 rows without provenance.
 - Series sums match the published totals exactly for every import year (0.0000% difference).
 - 147 candidates, 0 classified as primary commodities (the screen excludes them by design).
 - All registers: 0 duplicate ids, and every `GAP` row carries a note naming what is missing.

@@ -4,7 +4,7 @@
 
 ## What the data shows
 
-Egypt imported **USD 94.70 billion** of goods in 2024 against **USD 44.85 billion** of exports, a goods deficit of **USD 49.85 billion**. Imports were USD 70.44 billion in 2020, USD 89.21 billion in 2021, USD 96.19 billion in 2022 and USD 84.22 billion in 2023, so the 2024 level is slightly below the 2022 peak but 34% above 2020.
+Egypt imported **USD 94.70 billion** of goods in 2024 against **USD 44.85 billion** of exports, a goods deficit of **USD 49.85 billion**, the widest of the five years. Imports were USD 70.44 billion in 2020, USD 89.21 billion in 2021, USD 96.19 billion in 2022 and USD 84.22 billion in 2023, so the 2024 level is below the 2022 peak but 34% above 2020. Exports were USD 29.32 billion in 2020, 43.64 in 2021, 52.12 in 2022, 42.55 in 2023 and 44.85 in 2024, which means the 2024 deficit is wider than 2022 because exports fell while imports held.
 
 The composition of the increase matters more than the level. Between 2020 and 2024 the largest absolute increases were energy and food staples, not industrial inputs:
 

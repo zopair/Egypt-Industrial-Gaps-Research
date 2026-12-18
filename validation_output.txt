@@ -1,7 +1,9 @@
-egypt_trade_hs6_series.csv rows: 32694
+egypt_trade_hs6_series.csv rows: 39153
   duplicate (hs6, year, flow) keys: 0
   malformed HS6 codes: 0
   export 2020: 3070 HS6 codes
+  export 2021: 3271 HS6 codes
+  export 2022: 3188 HS6 codes
   export 2023: 3338 HS6 codes
   export 2024: 3326 HS6 codes
   import 2020: 4502 HS6 codes
