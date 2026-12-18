@@ -1,0 +1,38 @@
+{
+ "dataset": "Egypt HS6 trade series (imports and exports), 2020-2024 as available",
+ "reporter": "Egypt",
+ "reporter_code": 818,
+ "partner": "World",
+ "partner_code": 0,
+ "classification": "HS 6-digit as served by Comtrade clCode=HS",
+ "access_date": "2026-12-18",
+ "source": "UN Comtrade public preview API",
+ "years_retrieved": {
+  "2020": {
+   "import_hs6_count": 4502,
+   "export_hs6_count": 0
+  },
+  "2021": {
+   "import_hs6_count": 4492,
+   "export_hs6_count": 0
+  },
+  "2022": {
+   "import_hs6_count": 4646,
+   "export_hs6_count": 0
+  },
+  "2023": {
+   "import_hs6_count": 4613,
+   "export_hs6_count": 0
+  },
+  "2024": {
+   "import_hs6_count": 4707,
+   "export_hs6_count": 3326
+  }
+ },
+ "notes": [
+  "Only rows with customsCode=C00, motCode=0 and partnerCode=0 (World) are kept.",
+  "unit_value_usd_per_kg is derived (value / net weight) and is ESTIMATE-grade when weights are missing or flagged estimated by the reporter.",
+  "Comtrade public preview returns at most 500 rows per request; data was retrieved in HS6 code batches and de-duplicated by HS6 code.",
+  "Data status OFFICIAL_REPORTED means the value is Egypt official customs data as published by UN Comtrade; no analytical adjustment is applied."
+ ]
+}

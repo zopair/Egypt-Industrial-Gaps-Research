@@ -1,0 +1,7 @@
+gap_id,area,issue,effect_on_analysis,severity,mitigation,status
+DQ-001,Trade data,UN Comtrade public preview caps each response at 500 rows,Retrieval batched by HS6 code block; completeness depends on batch coverage verification,LOW,scripts/validate_datasets.py checks per-year HS6 counts and duplicate keys,DETECTED_AND_MANAGED
+DQ-002,Trade data,Egypt 2025 annual HS6 data not published in Comtrade at access date 2026-12-18,No 2025 column; 2025-2026 outlook must be PROJECTION,MEDIUM,Series stops at 2024; later years treated as projections with stated assumptions,OPEN
+DQ-003,Trade data,Reporter-flagged estimated values (isValueEstimated / isQtyEstimated),Some unit values weaker than reported values,MEDIUM,Per-row value_flag and quantity_flag columns preserved,MANAGED
+DQ-004,Domestic production,No accessible HS6-level Egyptian production census; CAPMAS industrial statistics are not open HS6 data,HIGH,Import value alone cannot prove a local supply gap; production verification is a separate stage,OPEN
+DQ-005,Market access,ITC Market Access Map and Trade Map not accessible without registration,Tariff and market-access analysis relies on official alternatives; coverage narrower,MEDIUM,Official sources used and named; unverified tariff lines left as GAP,OPEN
+DQ-006,Cost benchmarks,Industrial energy tariffs and wages change by decree and are reported inconsistently,Cost comparison must cite dated official/utility sources,MEDIUM,Every benchmark row carries source and date; secondary sources marked MEDIUM confidence,OPEN
