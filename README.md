@@ -54,7 +54,7 @@ data/csv/      egypt_trade_hs6_series.csv (39,153 rows), totals, chapter and HS6
                legal_incentives.csv, bottleneck_register.csv, data_gap_register.csv,
                policy_actions.csv
 data/json/     dataset metadata and FX reference
-reports/       01-17 analytical reports (see reports/README.md)
+reports/       01-18 analytical reports (see reports/README.md)
 policy_paper/  ministerial brief EN/AR, detailed paper EN/AR, phase findings EN/AR, zero-budget reform agenda
 sources/       source registry (32 referenced source IDs), data quality register
 methodology/   methodology, scoring model, limitations
@@ -93,6 +93,10 @@ Verification result: **class A 1, class B 20, class C 14, class D 34, class E 78
 ## Phase 3: polyester-chain feasibility screen
 
 Report 17 reconciles PTA (HS 291736) and MEG (HS 290531) import evidence, adds product-specific 2025 trade observations, documents downstream PET capacity, and assesses the announced Red Sea petrochemical project. The report does not claim operating PTA/MEG capacity, net FX savings, project commissioning or investment viability.
+
+## Phase 4: cross-sector industrial screen
+
+Report 18 screens steel, petrochemicals and automotive components using the 2020-2024 HS6 trade series, documented company/state-holding capacities and current government announcements. It is a research sequence, not an investment ranking. No net FX saving, spare capacity or local-content ratio is claimed. The recommended next gate is a 90-day zero-budget plant-product-buyer verification programme.
 
 ## Known limits
 
