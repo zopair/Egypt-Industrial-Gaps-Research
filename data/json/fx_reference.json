@@ -1,0 +1,11 @@
+{
+ "fx": {
+  "USD_EGP": 54.156937,
+  "USD_TRY": 51.387427,
+  "USD_MAD": 10.322364,
+  "USD_VND": 26071.966311,
+  "source": "open.er-api.com",
+  "retrieved": "2026-12-18T00:02Z",
+  "status": "MARKET_RATE_MEDIUM_CONFIDENCE"
+ }
+}
